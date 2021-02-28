@@ -1,0 +1,19 @@
+# 診断結果
+
+- {userName}のいいところは声です。{userName}の特徴的な声は皆を惹きつけ、心に残ります。
+- {userName}のいいところはまなざしです。{userName}のまなざしは鋭く、全てを見透かしているようです。
+- {userName}のいいところは情熱です。{userName}の情熱はすばらしいです。
+- {userName}のいいところは厳しさです。{userName}は厳しいですが、その中に優しさがあります。
+- {userName}のいいところはあごです。{userName}のあごは武器です。
+- {userName}のいいところは髪型です。{userName}の髪型はちょうどいいです。
+- {userName}のいいところは身長です。{userName}の身長はちょうどいい大きさです。
+- {userName}のいいところは手の大きさです。{userName}の手はちょうどいい大きさです。
+- {userName}のいいところは足の大きさです。{userName}の足はちょうどいい大きさです。
+- {userName}のいいところはお尻です。{userName}のお尻はちょうどいい大きさです。
+- {userName}のいいところは名前です。{userName}の名前はかっこいいです。
+- {userName}のいいところは匂いです。{userName}の匂いは特徴的です。
+- {userName}のいいところは全てです。{userName}の全てがいいです。
+- {userName}のいいところはお金です。{userName}はお金を沢山持っています。
+- {userName}のいいところは顔です。{userName}の顔がいいです。
+- {userName}のいいところはないです。{userName}のいいところはありません。
+- {userName}のいいところは優しさです。{userName}の優しい雰囲気や立ち振る舞いに多くの人が癒されています。
